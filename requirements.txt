@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain-groq
+langchain-core
+langgraph
+wikipedia
+feedparser
+requests
+python-dotenv
+pymongo
+bcrypt
+python-jose[cryptography]
